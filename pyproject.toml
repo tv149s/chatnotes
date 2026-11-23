@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatnotes"
+version = "0.1.0"
+description = "Turn recordings of Chinese (and English) conversations into clean, speaker-labelled notes: Whisper without the hallucinations, whole-text LLM proofreading, profile-based speaker diarization, and a labelling tool."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "scipy",
+  "sherpa-onnx>=1.10",
+  "pypinyin",
+  "aiohttp>=3.8",
+]
+
+[project.optional-dependencies]
+asr = ["faster-whisper>=1.0"]
+
+[project.scripts]
+chatnotes = "chatnotes.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chatnotes*"]
