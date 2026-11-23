@@ -40,9 +40,12 @@ Benchmarks on public corpora (AMI, AliMeeting) are next.
 ## Install
 
 ```sh
-pip install "chatnotes[asr] @ git+https://github.com/tv149s/chatnotes"
-sh scripts/download_models.sh            # speaker models → ~/chatnotes-models (about 35 MB)
+pip install "chatnotes[asr] @ https://github.com/tv149s/chatnotes/archive/refs/heads/main.zip"
+curl -sL https://raw.githubusercontent.com/tv149s/chatnotes/main/scripts/download_models.sh | sh
+                                         # speaker models → ~/chatnotes-models (about 35 MB)
 ```
+
+(or `git clone https://github.com/tv149s/chatnotes && pip install -e "./chatnotes[asr]"`)
 
 Also needed: `ffmpeg` (any audio format; without it, 16 kHz 16-bit WAV only).
 
