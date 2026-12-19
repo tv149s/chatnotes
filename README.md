@@ -1,5 +1,7 @@
 # chatnotes
 
+> Part of [AutoPhoneAgent](https://autophoneagent.com/), the dock that lets an AI answer your own phone. See all our [open-source parts](https://autophoneagent.com/opensource.html).
+
 Turn recordings of conversations — meetings, interviews, podcasts, a talk over coffee — into clean,
 speaker-labelled notes. Made for **Mandarin Chinese** first (English works for recognition and speakers).
 
